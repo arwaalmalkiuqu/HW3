@@ -1,0 +1,4 @@
+New Book:John Doe:9789999999999:3
+Clean Code:Robert Martin:9780132350884:3
+Java Basics:Ali Ahmed:9781234567890:2
+Data Structures:Sara Ali:9781111111111:5
